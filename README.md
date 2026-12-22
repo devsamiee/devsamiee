@@ -1,4 +1,5 @@
 #Hi there!! ✨️👾
+
 welcome to my GitHub profile 😼✨️
 
 I'm currently learning programming!👩🏻‍💻🧸
@@ -15,8 +16,10 @@ I enjoy learning more about software development🥳✨️
 
 ##Thanks for your visit💜✨️
 
-##🧸🪄A little about me...
--I enjoy like discovery new tecnologies 🧭
--Dreaming small just isn't my thing!👾✨️
+🧸🪄A little about me...
 
-Thanks for your visit💜✨️
+-I enjoy like discovery new tecnologies 🧭
+
+-Dreaming small just isn't my thing!👾✨️  
+
+
