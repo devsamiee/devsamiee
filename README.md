@@ -12,7 +12,8 @@ I enjoy learning more about software development🥳✨️
 - 🐍 Python
 - 🗄️ SQL- 
 - ☕ Java
-thanks for your visit💜✨️
+
+##Thanks for your visit💜✨️
 
 ##🧸🪄A little about me...
 -I enjoy like discovery new tecnologies 🧭
