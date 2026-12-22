@@ -1,16 +1,21 @@
-## Hi there 👋
+##Hi there!! ✨️👾
+welcome to my GitHub profile 😼✨️
 
-<!--
-**devsamiee/devsamiee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm currently learning programming!👩🏻‍💻🧸
 
-Here are some ideas to get you started:
+I enjoy learning more about software development🥳✨️
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technologies I'm learning 💻
+- 🌐 HTML
+- 🎨 CSS
+- ⚡ JavaScript
+- 🐍 Python
+- 🗄️ SQL- 
+- ☕ Java
+thanks for your visit💜✨️
+
+##🧸🪄A little about me...
+-I enjoy like discovery new tecnologies 🧭
+-Dreaming small just isn't my thing!👾✨️
+
+Thanks for your visit💜✨️
