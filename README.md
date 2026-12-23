@@ -1,27 +1,33 @@
 <img width="734" height="230" alt="banner" src="https://github.com/user-attachments/assets/d80fcd10-c5a2-46b4-b28b-33f45b99629a" />
 
-#Hi there!! ✨️👾
+Hello, world! ✦
 
-welcome to my GitHub profile 😼✨️
+Welcome to my GitHub profile 👾✨️
 
-I'm currently learning programming!👩🏻‍💻🧸
+I'm a beginner developer exploring the world of programming and software development.
 
-I enjoy learning more about software development🥳✨️
+Currently learning
 
-## Technologies I'm learning 💻
-- 🌐 HTML
-- 🎨 CSS
-- ⚡ JavaScript
-- 🐍 Python
-- 🗄️ SQL- 
-- ☕ Java
+HTML & CSS
 
-##Thanks for your visit💜✨️
+JavaScript
 
-🧸🪄A little about me...
+Python
 
--I enjoy like discovery new tecnologies 🧭
+SQL
 
--Dreaming small just isn't my thing!👾✨️  
+Interests
+
+Software development
+
+Technology
+
+Creative projects
+
+Learning new things
+
+A little about me
+
+Curious mind, endless ideas, and always learning.
 
 
